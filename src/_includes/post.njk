@@ -24,6 +24,25 @@ section: blog
   .post-body th{color:var(--white-pure);font-weight:700;background:var(--card-bg);}
   .post-body td{color:var(--text-muted-dark);}
   .post-cta{max-width:700px;margin:0 auto;padding:0 24px 100px;text-align:center;}
+
+  /* Large screens: wider article, bigger type (kept to a comfortable reading width) */
+  @media (min-width:1400px){
+    .post-hero{max-width:1000px;padding:170px 24px 56px;}
+    .post-eyebrow{font-size:15px;}
+    .post-title{font-size:58px;}
+    .post-date{font-size:15px;}
+    .post-hero-img{max-width:1000px;}
+    .post-body{max-width:860px;font-size:19px;padding:60px 24px 130px;}
+    .post-body h2{font-size:32px;margin:52px 0 20px;}
+    .post-body h3{font-size:24px;}
+    .post-body table{font-size:17px;}
+    .post-cta{max-width:860px;}
+  }
+  @media (min-width:1900px){
+    .post-hero,.post-hero-img{max-width:1100px;}
+    .post-title{font-size:66px;}
+    .post-body{max-width:920px;font-size:20px;}
+  }
 </style>
 
 <div class="post-hero">

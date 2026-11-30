@@ -32,6 +32,24 @@ layout: base.njk
   .post-card h3{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:19px;line-height:1.25;color:var(--white-pure);margin-bottom:10px;}
   .post-card p{font-size:14px;line-height:1.55;color:var(--text-muted-dark);}
   @media (max-width:700px){ .post-grid{grid-template-columns:1fr;max-width:480px;} }
+
+  /* Large screens: 3 then 4 columns so the grid fills wide monitors */
+  @media (min-width:1200px){
+    .post-grid{grid-template-columns:repeat(3,1fr);max-width:1400px;padding:100px 48px;gap:32px;}
+    .blog-hero{padding:190px 48px 110px;}
+    .blog-eyebrow{font-size:15px;}
+    .blog-title{font-size:68px;}
+    .blog-subtitle{font-size:20px;max-width:760px;}
+    .post-card-body{padding:26px 28px 30px;}
+    .post-card-date{font-size:13px;}
+    .post-card h3{font-size:22px;}
+    .post-card p{font-size:15.5px;}
+  }
+  @media (min-width:1800px){
+    .post-grid{grid-template-columns:repeat(4,1fr);max-width:1840px;gap:34px;}
+    .blog-title{font-size:80px;}
+    .blog-subtitle{font-size:22px;max-width:860px;}
+  }
 </style>
 
 <section class="blog-hero">
