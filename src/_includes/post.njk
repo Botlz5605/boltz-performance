@@ -23,7 +23,7 @@ section: blog
   .post-body th, .post-body td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(245,245,243,0.12);}
   .post-body th{color:var(--white-pure);font-weight:700;background:var(--card-bg);}
   .post-body td{color:var(--text-muted-dark);}
-  .post-cta{max-width:700px;margin:0 auto;padding:0 24px 100px;text-align:center;}
+  .post-cta{max-width:700px;margin:0 auto;padding:0 24px 100px;text-align:center;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;}
 
   /* Large screens: wider article, bigger type (kept to a comfortable reading width) */
   @media (min-width:1400px){
@@ -55,5 +55,6 @@ section: blog
   {{ content | safe }}
 </div>
 <div class="post-cta">
+  <a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-outline">Take The Free Assessment</a>
   <a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="btn-primary">Book Your Strategy Call</a>
 </div>

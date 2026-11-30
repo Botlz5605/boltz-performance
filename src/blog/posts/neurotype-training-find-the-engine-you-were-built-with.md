@@ -175,8 +175,8 @@ Five engines is accurate. It's also a lot to hold in your head.
 So inside our Neurobuild coaching, we group those five engines into three bigger drivers — the actual force behind the fuel:
 
 - **The Challenger** — Types 1A and 1B. Reward-driven, stimulus-hungry. You need a visible target, not just a plan.
-- **The Guardian** — Types 2A and 2B. Even-keeled day to day, but the power shows up when the stakes are real.
-- **The Storm** — Type 3. A powerful engine that struggles to downshift. Bloodwork's clean, but you feel wired and tired.
+- **The Operator** — Types 2A and 2B. Even-keeled day to day, but the power shows up when the stakes are real.
+- **The Architect** — Type 3. A powerful engine that struggles to downshift. Bloodwork's clean, but you feel wired and tired.
 
 Same wiring underneath. Just an easier way to remember which fuel your engine needs.
 
