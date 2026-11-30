@@ -92,6 +92,21 @@ text-decoration:none;letter-spacing:0.03em;text-transform:uppercase;transition:b
 }
 .btn-primary:hover{background:var(--orange-soft);transform:translateY(-2px);}
 
+.nav-right{display:flex;align-items:center;gap:12px;}
+.nav-quiz{
+color:var(--white-pure);border:1px solid rgba(245,245,243,0.4);padding:11px 22px;border-radius:3px;
+font-weight:600;font-size:14px;text-decoration:none;
+transition:border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;white-space:nowrap;
+}
+.nav-quiz:hover{border-color:var(--orange);color:var(--orange);transform:translateY(-2px);}
+.btn-outline{
+display:inline-block;color:var(--white-pure);border:1px solid rgba(245,245,243,0.4);
+padding:16px 40px;border-radius:3px;font-weight:700;font-size:15px;text-decoration:none;
+letter-spacing:0.03em;text-transform:uppercase;transition:border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+.btn-outline:hover{border-color:var(--orange);color:var(--orange);transform:translateY(-2px);}
+@media (max-width:760px){ .nav-quiz{display:none;} }
+
 /* ---------- FOOTER ---------- */
 footer{background:var(--black-deep);border-top:1px solid rgba(245,245,243,0.08);padding:52px 24px 36px;text-align:center;}
 .footer-credentials{font-size:13px;color:var(--text-muted-dark);letter-spacing:0.02em;margin-bottom:18px;}
@@ -105,7 +120,8 @@ footer p{font-size:13px;color:var(--text-muted-dark);}
 @media (min-width:1400px){
 .container{max-width:1400px;}
 .nav{padding:24px 56px;}
-.nav-logo{font-size:24px;} .nav-links a{font-size:16px;} .nav-cta{font-size:15px;padding:14px 28px;}
+.nav-logo{font-size:24px;} .nav-links a{font-size:16px;} .nav-cta{font-size:15px;padding:14px 28px;} .nav-quiz{font-size:14.5px;padding:13px 26px;}
+.btn-outline{font-size:16.5px;padding:19px 48px;}
 .btn-primary{font-size:16.5px;padding:20px 50px;}
 footer{padding:64px 56px 44px;}
 .footer-credentials,.footer-links a,footer p{font-size:15px;}
@@ -118,7 +134,10 @@ footer{padding:64px 56px 44px;}
 <nav class="nav" id="nav">
 <a href="/" class="nav-logo">BOLTZ<span> PERFORMANCE</span></a>
 <div class="nav-links"><a href="/blog/" class="{% if section == 'blog' %}active{% endif %}">Blog</a></div>
+<div class="nav-right">
+<a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="nav-quiz">Free Neurotype Assessment</a>
 <a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="nav-cta">Book Your Strategy Call</a>
+</div>
 </nav>
 
 {{ content | safe }}
