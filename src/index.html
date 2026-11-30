@@ -409,6 +409,151 @@
   .footer-links a{color:var(--text-muted-dark);text-decoration:none;font-size:13.5px;transition:color 0.2s ease;}
   .footer-links a:hover{color:var(--orange);}
   footer p{font-size:13px;color:var(--text-muted-dark);}
+
+  /* ---------- LARGE SCREENS (fill wide monitors) ---------- */
+  @media (min-width:1400px){
+    .container{max-width:1400px;}
+    .nav{padding:26px 56px;} .nav.scrolled{padding:16px 56px;}
+    .nav-logo{font-size:24px;} .nav-links a{font-size:15px;} .nav-cta{font-size:14.5px;padding:13px 28px;}
+
+    .hero-text-scrim{background:radial-gradient(ellipse 900px 640px at center 42%, rgba(6,6,6,0.62) 0%, rgba(6,6,6,0.34) 55%, rgba(6,6,6,0) 78%);}
+    .hero-content{max-width:1100px;}
+    .hero-category,.hero-eyebrow{font-size:15px;}
+    .hero-hook{font-size:25px;max-width:780px;}
+    .hero-title{font-size:88px;}
+    .hero-subtitle{font-size:21px;max-width:760px;}
+    .btn-primary{font-size:16.5px;padding:20px 50px;}
+    .hero-microtrust{font-size:15px;}
+
+    .pain-section,.solution-section,.about-section,.proof-section,.faq-section,.neurobuild-section{padding:140px 56px;}
+    .comparison-section{padding:0 56px 140px;}
+    .whatyouget-section,.gallery-section,.guides-section{padding:130px 56px;}
+
+    .pain-headline{font-size:58px;max-width:1100px;}
+    .pain-subhead{font-size:19.5px;max-width:820px;}
+    .pain-quotes{grid-template-columns:repeat(4,1fr);max-width:1440px;gap:24px;}
+    .pain-quote{padding:34px 30px;} .pain-quote p{font-size:19.5px;}
+    .pain-copy{font-size:20px;max-width:960px;}
+
+    .comparison-headline{font-size:52px;max-width:1100px;}
+    .comparison-grid{max-width:1240px;gap:36px;}
+    .comparison-col{padding:44px 42px;}
+    .comparison-col h3{font-size:23px;}
+    .comparison-col li{font-size:16.5px;margin-bottom:16px;}
+
+    .neurobuild-inner{max-width:960px;}
+    .neurobuild-eyebrow{font-size:15px;}
+    .neurobuild-headline{font-size:56px;}
+    .neurobuild-body{font-size:18px;max-width:780px;}
+    .neurobuild-type{font-size:15px;padding:11px 24px;}
+
+    .solution-headline{font-size:56px;max-width:1200px;}
+    .solution-subtext{font-size:19.5px;max-width:820px;}
+    .solution-grid{max-width:1480px;gap:34px;}
+    .solution-card{padding:48px 42px;}
+    .solution-card h3{font-size:28px;}
+    .solution-card p{font-size:17px;}
+    .solution-card ul li{font-size:16px;}
+    .outcome-strip{max-width:1240px;font-size:23px;padding:30px 40px;}
+    .extras-row{max-width:1300px;} .extra-chip{font-size:15px;padding:12px 24px;}
+
+    .whatyouget-headline{font-size:46px;margin-bottom:60px;}
+    .whatyouget-grid{grid-template-columns:repeat(3,1fr);max-width:1400px;gap:26px;}
+    .wyg-card{padding:34px 32px;}
+    .wyg-card h3{font-size:19px;} .wyg-card p{font-size:15.5px;}
+
+    .gallery-headline{font-size:48px;}
+    .gallery-subhead{font-size:18px;max-width:720px;}
+    .gallery-grid{grid-template-columns:repeat(6,1fr);max-width:1560px;gap:20px;}
+    .gallery-item .gallery-cap{font-size:13.5px;}
+
+    .about-grid{max-width:1360px;gap:90px;}
+    .about-eyebrow{font-size:15px;}
+    .about-headline{font-size:52px;}
+    .about-body p{font-size:17.5px;}
+    .about-chip{font-size:14.5px;padding:10px 20px;}
+
+    .proof-headline{font-size:50px;}
+    .proof-subhead{font-size:18px;max-width:720px;}
+    .stat-bar{max-width:1200px;gap:80px;}
+    .stat{max-width:260px;} .stat-number{font-size:52px;} .stat-label{font-size:15px;}
+    .spotlight-grid{max-width:1440px;gap:30px;}
+    .proof-wall-subhead{font-size:17px;max-width:680px;}
+    .proof-wall{columns:4 240px;max-width:1440px;column-gap:22px;}
+    .proof-shot{margin-bottom:22px;}
+    .google-reviews-section{padding:0 56px 130px;}
+    .google-reviews-headline{font-size:42px;}
+    .google-reviews-widget-wrap{max-width:1400px;}
+
+    .mid-cta{padding:84px 56px;}
+    .mid-cta-inner{max-width:900px;}
+    .mid-cta-headline{font-size:44px;} .mid-cta-sub{font-size:18px;}
+
+    .guides-headline{font-size:46px;}
+    .guides-subhead{font-size:18px;max-width:700px;}
+    .guides-grid{max-width:1240px;gap:30px;}
+    .guide-card-body{padding:36px 34px;}
+    .guide-card h3{font-size:24px;} .guide-card p{font-size:16px;} .guide-card-cta{font-size:15px;}
+
+    .faq-headline{font-size:50px;}
+    .faq-list{max-width:1000px;}
+    .faq-question{font-size:19px;padding:26px 4px;}
+    .faq-answer p{font-size:17px;}
+
+    .closing-section{padding:160px 56px;}
+    .closing-glow{width:1200px;height:600px;background:radial-gradient(ellipse 600px 300px at 50% 50%, rgba(194,65,12,0.22), transparent);}
+    .closing-content{max-width:1000px;}
+    .closing-headline{font-size:60px;}
+    .closing-sub{font-size:18.5px;}
+    .closing-stack-lead{font-size:16px;}
+    .closing-stack{max-width:640px;}
+    .closing-stack li{font-size:17px;}
+
+    footer{padding:64px 56px 44px;}
+    .footer-credentials,.footer-links a,footer p{font-size:15px;}
+  }
+
+  /* Extra-wide monitors */
+  @media (min-width:1900px){
+    .container{max-width:1680px;}
+    .hero-content{max-width:1240px;}
+    .hero-title{font-size:104px;}
+    .hero-hook{font-size:28px;max-width:880px;}
+    .hero-subtitle{font-size:23px;max-width:860px;}
+    .pain-headline,.solution-headline{font-size:66px;max-width:1300px;}
+    .pain-quotes{max-width:1700px;}
+    .pain-quote p{font-size:21px;}
+    .pain-copy{font-size:21.5px;max-width:1080px;}
+    .comparison-headline{font-size:60px;}
+    .comparison-grid{max-width:1440px;}
+    .comparison-col li{font-size:18px;}
+    .neurobuild-headline{font-size:64px;}
+    .neurobuild-inner{max-width:1080px;}
+    .neurobuild-body{font-size:19.5px;max-width:880px;}
+    .solution-grid{max-width:1720px;gap:40px;}
+    .solution-card{padding:56px 50px;}
+    .solution-card h3{font-size:32px;}
+    .solution-card p{font-size:18.5px;}
+    .solution-card ul li{font-size:17.5px;}
+    .outcome-strip{max-width:1440px;font-size:26px;}
+    .whatyouget-grid{max-width:1680px;gap:30px;}
+    .wyg-card{padding:40px 38px;}
+    .wyg-card h3{font-size:22px;} .wyg-card p{font-size:17px;}
+    .gallery-grid{max-width:1780px;gap:24px;}
+    .about-grid{max-width:1600px;}
+    .about-headline{font-size:60px;}
+    .about-body p{font-size:19px;}
+    .spotlight-grid,.proof-wall{max-width:1720px;}
+    .google-reviews-widget-wrap{max-width:1680px;}
+    .guides-grid{max-width:1440px;}
+    .faq-list{max-width:1160px;}
+    .faq-question{font-size:21px;}
+    .faq-answer p{font-size:18.5px;}
+    .closing-headline{font-size:70px;}
+    .closing-content{max-width:1160px;}
+    .closing-stack{max-width:720px;}
+    .closing-stack li{font-size:18.5px;}
+  }
 </style>
 </head>
 <body>

@@ -100,6 +100,17 @@ footer{background:var(--black-deep);border-top:1px solid rgba(245,245,243,0.08);
 .footer-links a{color:var(--text-muted-dark);text-decoration:none;font-size:13.5px;transition:color 0.2s ease;}
 .footer-links a:hover{color:var(--orange);}
 footer p{font-size:13px;color:var(--text-muted-dark);}
+
+/* ---------- LARGE SCREENS ---------- */
+@media (min-width:1400px){
+.container{max-width:1400px;}
+.nav{padding:24px 56px;}
+.nav-logo{font-size:24px;} .nav-links a{font-size:16px;} .nav-cta{font-size:15px;padding:14px 28px;}
+.btn-primary{font-size:16.5px;padding:20px 50px;}
+footer{padding:64px 56px 44px;}
+.footer-credentials,.footer-links a,footer p{font-size:15px;}
+}
+@media (min-width:1900px){ .container{max-width:1680px;} }
 </style>
 </head>
 <body>
