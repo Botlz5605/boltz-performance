@@ -48,6 +48,8 @@ Scale weight staying flat while your waist shrinks and your lifts go up is recom
 
 This is why the Whole Body Strength Matrix and the Multi Contraction Method both exist as separate pieces of the system rather than one generic split. Recomposition needs real resistance training that builds strength across full ranges of motion — not just enough movement to "stay active." The eccentric and isometric work in the Multi Contraction Method specifically builds the kind of connective tissue resilience that lets you push hard enough, consistently enough, for recomp to actually happen without your joints paying the price.
 
+How hard you can push also depends on how you recover. Your neurotype decides how much heavy work, volume and variety you can handle, and that matters more once your recovery buffer shrinks. See [Why Your Neurotype Matters More After 40](/blog/why-your-neurotype-matters-more-after-40/) for how each type should adjust.
+
 ## FAQs
 
 **How long does body recomposition take?**

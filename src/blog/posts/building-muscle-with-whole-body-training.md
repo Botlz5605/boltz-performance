@@ -82,7 +82,7 @@ The [Neurobuild quiz](https://neurotypeassessment.netlify.app) shows which of th
 ## FAQ
 
 **Can you build as much muscle with whole body training as with a split?**
-Yes. When total weekly volume is matched, research shows similar muscle growth across different frequencies.[^2] The best plan is the one you can repeat week after week.
+Yes. When total weekly volume is matched, research shows similar muscle growth across different frequencies.[^2] The best plan is the one you can repeat week after week. For a side-by-side comparison, see [Whole Body vs. Split Training](/blog/whole-body-vs-split-training/).
 
 **How many days a week should I train for muscle growth?**
 Three to four days works well for most people. That gives each muscle at least two exposures a week, which the frequency research supports.[^1]

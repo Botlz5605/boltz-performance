@@ -117,6 +117,8 @@ For most healthy men over 40, the answer depends on your primary goal.
 
 In reality, many successful fitness programmes use both — fasted walks on recovery days, fed strength sessions, fed interval training, and weekend outdoor cycling. Consistency always beats perfection.
 
+How much hard cardio you can recover from also depends on your neurotype. Some types handle intense intervals well, while others do better with mostly easy aerobic work. [Why Your Neurotype Matters More After 40](/blog/why-your-neurotype-matters-more-after-40/) explains how to match conditioning to your type.
+
 ## Pairing Cardio With The EOD Carb Cycling Method
 
 One effective nutrition strategy for men over 40 is the EOD (Every Other Day) Carb Cycling Method.

@@ -183,7 +183,7 @@ No. Failure isn't required for progress, and the latest ACSM review found no con
 Around 2–4 minutes for demanding 2–3 rep work. Take more if that's what it takes to hit another strong set.
 
 **Is whole-body training better than a split after 40?**
-Not automatically. Both work. Whole-body training is attractive because it hits your major patterns often without needing five gym days a week.
+Not automatically. Both work. Whole-body training is attractive because it hits your major patterns often without needing five gym days a week. The full comparison is in [Whole Body vs. Split Training](/blog/whole-body-vs-split-training/).
 
 **Can I add higher-rep work?**
 Yes — moderate-rep accessory work is useful when strength and size are both goals. Keep the heavy compound lifts as your foundation and build volume around them strategically.
