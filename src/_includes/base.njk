@@ -3,41 +3,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{ title }} — Boltz Performance Coaching</title>
-{% if description %}<meta name="description" content="{{ description }}">{% elif excerpt %}<meta name="description" content="{{ excerpt }}">{% endif %}
+<title>{{ seoTitle or title }} | Boltz Performance</title>
+{% set metaDescription = description or excerpt %}
+{% if metaDescription %}<meta name="description" content="{{ metaDescription }}">{% endif %}
 <link rel="canonical" href="https://coachboltz.com{{ page.url }}">
-<meta property="og:type" content="{% if date %}article{% else %}website{% endif %}">
-<meta property="og:title" content="{{ title }} — Boltz Performance Coaching">
-<meta property="og:description" content="{{ description or excerpt }}">
+<meta property="og:type" content="{% if date and section == 'blog' and page.url != '/blog/' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ seoTitle or title }} | Boltz Performance">
+<meta property="og:description" content="{{ metaDescription }}">
 <meta property="og:url" content="https://coachboltz.com{{ page.url }}">
 {% if image %}<meta property="og:image" content="https://coachboltz.com{{ image }}">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Boltz Performance Coaching",
-  "url": "https://coachboltz.com/",
-  "founder": { "@type": "Person", "name": "Matt Bolton", "alternateName": "Coach Boltz" },
-  "sameAs": ["https://instagram.com/iamcoachboltz"]
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://coachboltz.com/#business",
+      "name": "Boltz Performance Coaching",
+      "url": "https://coachboltz.com/",
+      "image": "https://coachboltz.com/images/coach-intro.webp",
+      "description": "Online 1:1 strength and nutrition coaching for adults 40+, built around a neurotype assessment and bloodwork review.",
+      "areaServed": "Worldwide",
+      "priceRange": "$300-$400 per month",
+      "founder": { "@id": "https://coachboltz.com/#coach" },
+      "sameAs": ["https://instagram.com/iamcoachboltz"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://coachboltz.com/#coach",
+      "name": "Matt Bolton",
+      "alternateName": "Coach Boltz",
+      "jobTitle": "Online Strength and Nutrition Coach",
+      "url": "https://coachboltz.com/#about",
+      "image": "https://coachboltz.com/images/coach-intro.webp",
+      "worksFor": { "@id": "https://coachboltz.com/#business" },
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "ISSA Elite Trainer", "recognizedBy": { "@type": "Organization", "name": "International Sports Sciences Association" } }
+      ],
+      "knowsAbout": ["Strength training over 40", "Body recomposition", "Nutrition coaching", "Carb cycling", "Neurotype training", "Isometric and eccentric training"],
+      "sameAs": ["https://instagram.com/iamcoachboltz"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://coachboltz.com/#website",
+      "url": "https://coachboltz.com/",
+      "name": "Boltz Performance",
+      "publisher": { "@id": "https://coachboltz.com/#business" }
+    }
+  ]
 }
 </script>
-{% if date %}
+{% if section == 'blog' and page.url != '/blog/' %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "headline": {{ title | dump | safe }},
+  "description": {{ metaDescription | dump | safe }},
   "datePublished": "{{ date | date('yyyy-LL-dd') }}",
-  "description": {{ (description or excerpt) | dump | safe }},
+  "dateModified": "{{ (updated or date) | date('yyyy-LL-dd') }}",
+  "mainEntityOfPage": "https://coachboltz.com{{ page.url }}",
   {% if image %}"image": "https://coachboltz.com{{ image }}",{% endif %}
-  "author": { "@type": "Person", "name": "Matt Bolton", "alternateName": "Coach Boltz" },
-  "publisher": { "@type": "Organization", "name": "Boltz Performance Coaching" }
+  "author": { "@id": "https://coachboltz.com/#coach" },
+  "publisher": { "@id": "https://coachboltz.com/#business" },
+  "isPartOf": { "@id": "https://coachboltz.com/#website" }
 }
 </script>
+{% set faqJson = content | faqSchema %}
+{% if faqJson %}<script type="application/ld+json">{{ faqJson | safe }}</script>{% endif %}
 {% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800&display=swap"></noscript>
 <style>
 :root{
 --black:#0A0A0A;
@@ -47,6 +86,7 @@
 --white-pure:#FFFFFF;
 --orange:#C2410C;
 --orange-soft:#E2540E;
+--orange-text:#E86A2C;
 --orange-glow:rgba(194,65,12,0.18);
 --text-muted-dark:rgba(245,245,243,0.66);
 --text-muted-light:rgba(10,10,10,0.68);
@@ -71,7 +111,7 @@ backdrop-filter:blur(6px);
 border-bottom:1px solid rgba(245,245,243,0.08);
 }
 .nav-logo{font-family:'Anton',sans-serif;font-size:20px;letter-spacing:0.03em;color:var(--white-pure);text-transform:uppercase;text-decoration:none;}
-.nav-logo span{color:var(--orange);}
+.nav-logo span{color:var(--orange-text);}
 .nav-links{display:flex;gap:36px;align-items:center;}
 .nav-links a{
 color:var(--white);text-decoration:none;font-size:14.5px;font-weight:500;opacity:0.82;
@@ -135,7 +175,7 @@ footer{padding:64px 56px 44px;}
 <a href="/" class="nav-logo">BOLTZ<span> PERFORMANCE</span></a>
 <div class="nav-links"><a href="/blog/" class="{% if section == 'blog' %}active{% endif %}">Blog</a></div>
 <div class="nav-right">
-<a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="nav-quiz">Free Neurotype Assessment</a>
+<a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="nav-quiz">Free Neurobuild Assessment</a>
 <a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="nav-cta">Book Your Strategy Call</a>
 </div>
 </nav>

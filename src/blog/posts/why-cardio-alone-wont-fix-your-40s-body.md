@@ -1,8 +1,10 @@
 ---
 title: "Why Cardio Alone Won't Fix Your 40s Body"
+seoTitle: "Why Cardio Alone Won't Fix Your 40s Body"
 date: 2026-08-10
 image: "/images/gallery-pullup.webp"
 excerpt: "More running isn't the fix for a slowing metabolism after 40. Here's what actually moves the needle — and why your engine needs a rebuild, not just more miles."
+description: "More running won't fix a slowing metabolism after 40. Why strength training and smarter nutrition move body composition more than extra cardio does."
 ---
 
 ## The Treadmill Trap

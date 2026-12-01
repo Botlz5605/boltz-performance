@@ -1,8 +1,10 @@
 ---
 title: "Neurotype Training: Find The Engine You Were Built With"
+seoTitle: "Neurotype Training: Find Your Type"
 date: 2026-08-24
 image: "/images/hero-background.webp"
 excerpt: "Your body runs like an engine, and there are five kinds. Most guys over 35 have been running the wrong fuel for years — here's how to find the type you actually are and train it right."
+description: "What neurotype training is, the main types, and how matching your program to your nervous system makes training and nutrition stick after 40."
 ---
 
 ## Key Takeaways

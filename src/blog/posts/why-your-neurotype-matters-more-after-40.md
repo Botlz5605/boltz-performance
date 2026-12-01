@@ -1,8 +1,10 @@
 ---
 title: "Why Your Neurotype Matters More After 40"
+seoTitle: "Why Your Neurotype Matters More After 40"
 date: 2026-08-17
 image: "/images/coach-intro.webp"
 excerpt: "The same generic program that got you results at 25 might be the reason you're stuck at 45. Here's what neurotype training actually is, and why the mismatch hits so much harder once recovery capacity starts shrinking."
+description: "The generic program that worked at 25 may be why you're stuck at 45. What neurotype training is and why the mismatch hits harder as recovery slows."
 ---
 
 You've probably noticed it. The program that used to work — the one from a magazine, a buddy, or an app — doesn't hit the same anymore. You do the work. You show up. And the results just aren't there like they used to be.

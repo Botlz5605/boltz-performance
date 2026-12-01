@@ -5,11 +5,13 @@ section: blog
 <style>
   .post-hero{padding:150px 24px 50px;max-width:760px;margin:0 auto;}
   .post-eyebrow{
-    display:inline-block;color:var(--orange);font-weight:600;font-size:13px;
+    display:inline-block;color:var(--orange-text);font-weight:600;font-size:13px;
     letter-spacing:0.16em;text-transform:uppercase;margin-bottom:18px;
   }
   .post-title{font-size:clamp(28px,5.5vw,44px);line-height:1.15;color:var(--white-pure);margin-bottom:16px;}
   .post-date{font-size:13.5px;color:var(--text-muted-dark);}
+  .post-date a{color:var(--white-pure);text-decoration:none;font-weight:600;}
+  .post-date a:hover{color:var(--orange-text);}
   .post-hero-img{width:100%;max-width:760px;margin:0 auto;display:block;border-radius:10px;aspect-ratio:16/9;object-fit:cover;}
   .post-body{max-width:700px;margin:0 auto;padding:50px 24px 110px;font-size:16.5px;line-height:1.75;color:var(--text-muted-dark);}
   .post-body h2{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:24px;color:var(--white-pure);margin:40px 0 16px;}
@@ -48,9 +50,9 @@ section: blog
 <div class="post-hero">
   <span class="post-eyebrow">Boltz Performance Blog</span>
   <h1 class="post-title display">{{ title }}</h1>
-  <div class="post-date">{{ date | date("MMMM D, YYYY") }}</div>
+  <div class="post-date">By <a href="/#about">Coach Boltz</a>, ISSA Elite Trainer &middot; <time datetime="{{ date | date('yyyy-LL-dd') }}">{{ date | date("MMMM D, YYYY") }}</time>{% if updated %} &middot; Updated <time datetime="{{ updated | date('yyyy-LL-dd') }}">{{ updated | date("MMMM D, YYYY") }}</time>{% endif %}</div>
 </div>
-{% if image %}<img class="post-hero-img" src="{{ image }}" alt="{{ title }}">{% endif %}
+{% if image %}<img class="post-hero-img" src="{{ image }}" alt="{{ imageAlt or '' }}" fetchpriority="high">{% endif %}
 <div class="post-body">
   {{ content | safe }}
 </div>

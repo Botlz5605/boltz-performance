@@ -1,8 +1,10 @@
 ---
 title: "Whole Body Training: A Short History, and Why It's Making a Comeback"
+seoTitle: "Whole Body Training: History & Comeback"
 date: 2026-09-11
 image: "/images/gallery-pullup.webp"
 excerpt: "Whole body training built some of the strongest physiques in history, then fell out of favor for decades. Here's why it's back — and where it still falls short."
+description: "Whole body training built some of the strongest physiques in history, fell out of favor, and is back. Why it works, and where it still falls short."
 ---
 
 Whole body training isn't a new trend. It's the original way people trained — and for decades, it built some of the strongest, most complete physiques the sport has ever seen.

@@ -1,8 +1,10 @@
 ---
 title: "Body Recomposition After 40: Can You Really Build Muscle and Lose Fat at Once?"
+seoTitle: "Body Recomposition After 40: Does It Work?"
 date: 2026-08-17
 image: "/images/gallery-bicep.webp"
 excerpt: "Every piece of advice tells you to pick a lane — bulk or cut. Here's why that's outdated for a lot of men over 40, and what actually has to be true for recomposition to work."
+description: "Yes, you can build muscle and lose fat at the same time after 40. What has to be true for recomp to work, how to track it, and how long it takes."
 ---
 
 You've heard it a hundred times: pick a lane. Either you're bulking or you're cutting. You can't build muscle and lose fat at the same time — not really, not seriously.

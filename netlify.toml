@@ -1,3 +1,22 @@
 [build]
   command = "npm run build"
   publish = "_site"
+
+# Images rarely change, but they are not fingerprinted, so cache for 30 days
+# rather than forever. If you replace an image, give it a new file name.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+# HTML always revalidates so new posts and edits show up immediately.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

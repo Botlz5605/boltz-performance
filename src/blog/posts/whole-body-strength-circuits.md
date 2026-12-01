@@ -1,8 +1,10 @@
 ---
 title: "Whole Body Strength Circuits: 2–3 Rep Workouts For Men Over 40"
+seoTitle: "Whole Body Strength Circuits Over 40"
 date: 2026-08-12
 image: "/images/gallery-whiteboard.webp"
 excerpt: "You don't need to live in the gym to get strong after 40. Four lifts, low reps, real rest — here's the whole-body strength circuit that builds muscle without wrecking your recovery."
+description: "Four lifts, 2-3 reps, real rest: the whole body strength circuit that builds strength and muscle after 40 without wrecking your recovery."
 ---
 
 You don't need to live in the gym to get strong.

@@ -1,8 +1,10 @@
 ---
 title: "Unilateral vs. Bilateral Training: When to Use One Leg or Two"
+seoTitle: "Unilateral vs Bilateral Training"
 date: 2026-11-10
 image: "/images/faq-background.webp"
 excerpt: "Single-limb and two-limb exercises build similar muscle. Each one builds the most strength in the way you train it. Here is what the research says and how to choose after 40."
+description: "Single-limb and two-limb exercises build similar muscle, and each builds the most strength in the way you train it. What the research says and how to choose."
 ---
 
 A back squat uses both legs. A split squat uses one leg for most of the work. A barbell bench press uses both arms. A single-arm dumbbell press uses one.

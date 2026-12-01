@@ -1,13 +1,14 @@
 ---
 title: Blog
-description: Training, nutrition, and hormone strategy for men 40+ from Coach Boltz. No fluff, no generic programs.
+seoTitle: Strength, Nutrition & Fat Loss Blog for Adults 40+
+description: Evidence-based training, nutrition, and fat loss advice for adults 40+ from Coach Boltz, ISSA Elite Trainer. No fluff, no generic programs.
 section: blog
 layout: base.njk
 ---
 <style>
   .blog-hero{padding:170px 24px 90px;text-align:center;border-bottom:1px solid rgba(245,245,243,0.08);}
   .blog-eyebrow{
-    display:inline-block;color:var(--orange);font-weight:600;font-size:13px;
+    display:inline-block;color:var(--orange-text);font-weight:600;font-size:13px;
     letter-spacing:0.16em;text-transform:uppercase;margin-bottom:20px;
   }
   .blog-title{font-size:clamp(32px,6.5vw,54px);line-height:1.1;color:var(--white-pure);margin-bottom:18px;}
@@ -30,7 +31,7 @@ layout: base.njk
   .post-card:hover{transform:translateY(-4px);}
   .post-card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
   .post-card-body{padding:22px 24px 26px;}
-  .post-card-date{font-size:12px;color:var(--orange);letter-spacing:0.04em;text-transform:uppercase;font-weight:600;margin-bottom:10px;}
+  .post-card-date{font-size:12px;color:var(--orange-text);letter-spacing:0.04em;text-transform:uppercase;font-weight:600;margin-bottom:10px;}
   .post-card h3{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:19px;line-height:1.25;color:var(--white-pure);margin-bottom:10px;}
   .post-card p{font-size:14px;line-height:1.55;color:var(--text-muted-dark);}
   @media (max-width:700px){ .post-grid{grid-template-columns:1fr;max-width:480px;} }
@@ -59,7 +60,7 @@ layout: base.njk
     <span class="blog-eyebrow">The Boltz Performance Blog</span>
     <h1 class="blog-title display">Training, Nutrition, And <span>No-BS Coaching Advice</span></h1>
     <p class="blog-subtitle">Straight talk for people who want their body to keep up with everything else they're building. New posts land here first.</p>
-    <div class="blog-hero-cta"><a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">Take The Free Neurotype Assessment</a></div>
+    <div class="blog-hero-cta"><a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-primary">Take The Free Neurobuild Assessment</a></div>
     <p class="blog-hero-note">Find out which engine you're running before you train another day.</p>
   </div>
 </section>
@@ -68,7 +69,7 @@ layout: base.njk
 <div class="post-grid">
   {% for post in collections.posts %}
   <a class="post-card" href="{{ post.url }}">
-    {% if post.data.image %}<img src="{{ post.data.image }}" alt="{{ post.data.title }}" loading="lazy">{% endif %}
+    {% if post.data.image %}<img src="{{ post.data.image }}" alt="{{ post.data.imageAlt or '' }}" loading="lazy">{% endif %}
     <div class="post-card-body">
       <div class="post-card-date">{{ post.data.date | date("MMMM D, YYYY") }}</div>
       <h3>{{ post.data.title }}</h3>
