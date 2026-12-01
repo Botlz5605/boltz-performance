@@ -165,7 +165,7 @@ It's the way your brain and nerves respond to training. It tells you how much we
 Yes. Most people are a mix, leaning toward one type. A quiz gives you a starting point. It's not the full picture.
 
 **Does my neurotype change as I get older?**
-Your wiring stays the same. But your hormones change what that wiring can do. That's why a plan that worked at 28 can stop working at 45 — even if your type never changed.
+Your wiring stays the same. But your hormones change what that wiring can do. That's why a plan that worked at 28 can stop working at 45 — even if your type never changed. For how each type should adjust, read [Why Your Neurotype Matters More After 40](/blog/why-your-neurotype-matters-more-after-40/).
 
 **How is this different from a personality test?**
 A personality test tells you how you act with people. This tells you how your body reacts to training stress. Two different things.
@@ -190,6 +190,6 @@ Your bloodwork tells you what your body can actually do with that wiring today.
 
 That gap is what we close inside Boltz Performance Coaching.
 
-[Take the Neurotype Quiz →](https://neurotypeassessment.netlify.app)
+[Take the free Neurobuild Assessment →](https://neurotypeassessment.netlify.app)
 
 Ready to close the gap? Use the button below to book your strategy call.

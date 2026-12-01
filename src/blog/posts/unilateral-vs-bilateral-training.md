@@ -69,7 +69,7 @@ Very little research looks at people over 40 specifically. One small, non-random
 
 The Matrix trains squat, hinge, push, and pull in every session, and each of those patterns can be trained with two limbs or one. The research above gives a simple rule for choosing. Use bilateral versions when you want maximum two-limb strength. Use unilateral versions when you want to find and fix side-to-side differences, or when a two-limb version bothers a joint.
 
-For the circuit-style version of this approach, see [Whole Body Strength Circuits](/blog/whole-body-strength-circuits/).
+For the circuit-style version of this approach, see [Whole Body Strength Circuits](/blog/whole-body-strength-circuits/). If you're still choosing between whole body training and a split, see [Whole Body vs. Split Training](/blog/whole-body-vs-split-training/).
 
 ## Common mistakes
 
