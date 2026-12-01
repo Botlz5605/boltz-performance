@@ -1,8 +1,10 @@
 ---
 title: "Building Muscle with Whole Body Training: What the Research Says and How to Set It Up"
+seoTitle: "Building Muscle With Whole Body Training"
 date: 2026-10-01
 image: "/images/gallery-cablepress.webp"
 excerpt: "Whole body training builds muscle when the weekly volume is there. Here is what the research says about frequency and volume, and how the Whole Body Strength Matrix puts it to work."
+description: "What the research says about frequency and volume for muscle growth, and how to set up whole body training 3-4 days a week after 40."
 ---
 
 Whole body training builds muscle. The research backs it, and the setup is simpler than most split routines.

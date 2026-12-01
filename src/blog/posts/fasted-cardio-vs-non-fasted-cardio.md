@@ -1,8 +1,10 @@
 ---
 title: "Fasted Cardio vs Non-Fasted Cardio: Which Is Better for Men Over 40?"
+seoTitle: "Fasted vs Non-Fasted Cardio After 40"
 date: 2026-08-11
 image: "/images/gallery-cablepress.webp"
 excerpt: "Fasted or fed before your cardio session — does it actually matter after 40? Here's what the evidence says about fat loss, muscle retention, and how to pair it with an EOD carb cycling approach."
+description: "Does eating before cardio matter after 40? What the evidence says about fat loss and muscle retention, and how to pair cardio with carb cycling."
 ---
 
 If you're in your 40s and trying to lose body fat while building or maintaining lean muscle, you've probably heard conflicting advice. Some fitness experts swear by fasted cardio, while others insist eating before exercise produces better results.

@@ -14,7 +14,11 @@ collections:
     slug: "{{slug}}"
     fields:
       - { label: "Title", name: "title", widget: "string" }
+      - { label: "SEO Title (optional, under 45 characters; shows in Google instead of the title)", name: "seoTitle", widget: "string", required: false }
       - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Last Updated (optional, set when you meaningfully revise a post)", name: "updated", widget: "datetime", required: false }
       - { label: "Cover Image", name: "image", widget: "image", required: false }
+      - { label: "Cover Image Alt Text (describe the photo, not the post title)", name: "imageAlt", widget: "string", required: false }
       - { label: "Short Excerpt (shows on the blog list page)", name: "excerpt", widget: "text" }
+      - { label: "Meta Description (optional, 120-155 characters; shows in Google)", name: "description", widget: "text", required: false }
       - { label: "Post Body", name: "body", widget: "markdown" }

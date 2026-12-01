@@ -1,8 +1,10 @@
 ---
 title: "Whole Body vs. Split Training: Which One Fits You?"
+seoTitle: "Whole Body vs Split Training"
 date: 2026-10-26
 image: "/images/gallery-bicep.webp"
 excerpt: "Research shows whole body and split training build similar muscle when weekly work is the same. Here is how to choose the one you will actually stick with."
+description: "Whole body and split training build similar muscle when weekly sets match. A side-by-side comparison and a simple way to pick the one you'll stick with."
 ---
 
 You have two big choices for how to lay out your week. You can train your whole body each session. Or you can split the body up and train a few muscles per day. Both work. The research is clear on that. The better question is which one fits your life, your joints, and your goals.

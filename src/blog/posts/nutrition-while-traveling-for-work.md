@@ -1,8 +1,10 @@
 ---
 title: "How to Stay On Track With Nutrition While Traveling For Work"
+seoTitle: "Nutrition While Traveling for Work"
 date: 2026-08-17
 image: "/images/faq-background.webp"
 excerpt: "Travel doesn't have to mean starting over every time you get home. Here's the practical playbook for staying on track with training and nutrition when your schedule isn't yours."
+description: "A practical playbook for staying on track with nutrition and training when you travel for work, so you don't start over every time you get home."
 ---
 
 Travel is where most nutrition plans quietly die. Not because you don't care — because the plan you were running at home doesn't survive contact with airports, hotel breakfasts, client dinners, and a gym that may or may not exist.
