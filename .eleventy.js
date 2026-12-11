@@ -7,6 +7,9 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/admin");
+  // Rebuild Playbook funnel pages are plain HTML, copied as they are.
+  eleventyConfig.addPassthroughCopy("src/playbook");
+  eleventyConfig.addPassthroughCopy("src/built-by-boltz");
   eleventyConfig.addPassthroughCopy({ "src/index.html": "index.html" });
   eleventyConfig.addFilter("date", (value, format) => {
     const d = new Date(value);

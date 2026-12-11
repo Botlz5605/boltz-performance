@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Playbook is ready | Boltz Performance</title>
+<meta name="description" content="Your Rebuild Playbook download.">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a coach's sales page, direct and calm, not hype
+   IDEA the Playbook itself, a dark blue field manual with tabbed type sections
+   PICTURE the book cover drawn large with Challenger, Operator, Architect tabs; a 12-week grid for Built By Boltz
+   COLOUR his brand: Authority Blue #0D1B2A ground, Performance Orange #F4611A accent, light grey #e8e6e0 bands
+   TYPE Outfit 800 + Outfit 400
+   LAYOUT laptop: hero copy left, book right, bands below; phone: title, book, button, then sections */
+:root{color-scheme:light dark;--blue:#0D1B2A;--blue2:#16283b;--or:#F4611A;--or2:#d9500f;--grey:#e8e6e0;--bg:light-dark(#ffffff,#0b1622);--band:light-dark(#e8e6e0,#111f2e);--card:light-dark(#ffffff,#16283b);--ink:light-dark(#0D1B2A,#eef0f2);--mute:light-dark(#4a5866,#a9b4bf);--line:light-dark(#d4d1c9,#26394d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,58px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:66ch}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.dark{background:var(--blue);color:#eef0f2}
+.dark p{color:#c9d2db}
+.grey{background:var(--band)}
+nav{background:var(--blue);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(5vw,16px)}
+.mark{font-weight:800;font-size:20px;letter-spacing:-.01em}.mark b{color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:10px;background:var(--or);color:#fff;font:600 18px Outfit,sans-serif;text-decoration:none;border:0;cursor:pointer;text-align:center}
+.btn:hover{background:var(--or2)}.btn:focus-visible,.alt:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.sm{min-height:44px;font-size:16px;padding:8px 18px}
+.alt{display:inline-block;margin-top:14px;color:inherit;font-size:16px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.price{font-size:15px;color:#c9d2db;margin-top:12px}
+.fig{position:relative;min-height:340px}
+.fig svg{width:100%;height:100%;display:block}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.dark .card{background:var(--blue2);border-color:#26394d}
+blockquote{margin:0;font-size:20px;line-height:1.4;font-weight:500}
+.type h3{color:var(--or)}
+.type dl{margin:0;display:grid;gap:8px}.type dt{font-size:14px;color:var(--mute)}.type dd{margin:0 0 6px}
+ol.ch{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 40px}
+ol.ch li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:10px}
+ol.ch span{font-weight:600;color:var(--or)}
+ul.tick{padding:0;margin:0 0 1em;list-style:none}ul.tick li{padding:6px 0 6px 30px;position:relative}
+ul.tick li::before{content:"";position:absolute;left:4px;top:14px;width:12px;height:7px;border-left:3px solid var(--or);border-bottom:3px solid var(--or);transform:rotate(-45deg)}
+ul.cross li::before{border:0;width:14px;height:3px;background:var(--mute);transform:none;top:17px}
+.buy{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.big{font-size:clamp(48px,7vw,72px);font-weight:800;line-height:1}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin:10px 0 0}
+footer{background:var(--blue);color:#a9b4bf;font-size:14px;padding:28px max(5vw,16px)}
+.ok{display:inline-block;background:#2a7d4f;color:#fff;border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;margin-bottom:14px}
+.offer{border:2px solid var(--or);border-radius:18px;padding:clamp(20px,4vw,40px);background:var(--card)}
+.weeks{display:grid;grid-template-columns:2.2em repeat(12,minmax(0,1fr));gap:5px;font-size:13px}
+.weeks i{display:block;aspect-ratio:1;border-radius:4px;background:#26394d}
+.weeks i.on{background:var(--or)}.weeks i.lt{background:#f7a26f}
+.weeks em{font-style:normal;color:#a9b4bf;text-align:center}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--or);color:#fff;font-weight:800;margin-bottom:12px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:15px;color:var(--mute);font-weight:600}
+@media(max-width:900px){.hero,.buy{grid-template-columns:minmax(0,1fr)}.fig{min-height:280px;max-width:460px}.cols3,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.cols2,ol.ch{grid-template-columns:minmax(0,1fr)}.weeks{gap:3px}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.mark a{color:inherit;text-decoration:none}
+footer a{color:#c9d2db}
+.hide{display:none}
+</style>
+</head>
+<body>
+<nav><div class="mark"><a href="/">Boltz <b>Performance</b></a></div></nav>
+<main>
+<section class="band dark"><div class="in hero">
+<div><span class="ok">Order confirmed</span>
+<h1>Your Playbook is ready</h1>
+<p style="font-size:19px">Download it now. I've also emailed you a copy. If it isn't in your inbox in 5 minutes, check your spam folder.</p>
+<a class="btn dl" href="#" id="dl-main">Download the Playbook</a>
+<p class="hide" id="dl-missing">Your download link is in the email I just sent you. If you can't find it, reply to that email and I'll send it again.</p>
+<p class="price">First step: take the free Neurobuild quiz and find your type. <a href="https://neurobuildquiz.com/" target="_blank" rel="noopener" style="color:#fff">Take the quiz</a></p></div>
+<div class="fig" id="book2"></div>
+</div></section>
+
+<section class="band"><div class="in">
+<div class="offer" id="bbb-upsell">
+<p style="color:var(--or);font-weight:600;margin-bottom:6px">One more thing before you go</p>
+<h2>Want me to build your next 12 weeks for you?</h2>
+<p>The Playbook gives you templates for your type. Built By Boltz gives you a plan I write for you, around your body, your schedule, your kit and your type.</p>
+<div class="cols2" style="margin:20px 0">
+<ul class="tick"><li>Your 12-week training program, built by me in my coaching app</li><li>Your nutrition targets and a meal plan</li><li>A 10 to 15 minute video where I walk you through it</li></ul>
+<ul class="tick"><li>One round of changes in your first 7 days</li><li>Ready within 5 working days</li><li>If you join my coaching within 30 days, the full $197 comes off your first month</li></ul>
+</div>
+<p>I take 5 builds a week so each one gets my full attention. You can add it now in one click, without entering your card again.</p>
+<button class="btn" type="button" id="bbb-yes">Yes, build my plan for $197</button>
+<p class="price" style="color:var(--mute)">Charged to the card you just used. You don't need to enter it again.</p>
+<a class="alt dl" href="#" id="bbb-no">No thanks, I'll run the Playbook on my own</a>
+<p id="bbb-message" role="status" aria-live="polite" style="color:var(--or2);font-weight:600;margin-top:12px"></p>
+</div>
+</div></section>
+</main>
+<footer><div class="in">Boltz Performance · <a href="/">coachboltz.com</a> · <a href="https://instagram.com/iamcoachboltz" target="_blank" rel="noopener">Instagram @iamcoachboltz</a> · <a href="/privacy/">Privacy</a></div></footer>
+<script>
+{
+const book=()=>`<svg viewBox="0 0 440 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The Rebuild Playbook cover with tabs for Challenger, Operator and Architect">
+<ellipse cx="215" cy="334" rx="170" ry="14" fill="#000" opacity=".35"/>
+<g transform="rotate(-4 220 180)">
+<rect x="86" y="34" width="250" height="296" rx="6" fill="#e8e6e0"/>
+<rect x="80" y="30" width="250" height="296" rx="6" fill="#f4f2ec"/>
+${[["Challenger",70],["Operator",130],["Architect",190]].map(([t,y],i)=>`<g><rect x="318" y="${y}" width="74" height="46" rx="6" fill="${['#F4611A','#f7a26f','#c9d2db'][i]}"/><text x="358" y="${y+28}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="600" font-size="12" fill="#0D1B2A">${t}</text></g>`).join('')}
+<rect x="70" y="24" width="252" height="300" rx="6" fill="#16283b"/>
+<rect x="70" y="24" width="24" height="300" rx="6" fill="#F4611A"/>
+<rect x="94" y="24" width="4" height="300" fill="#0D1B2A" opacity=".5"/>
+<text x="118" y="78" font-family="Outfit,sans-serif" font-weight="500" font-size="14" fill="#F4611A">Boltz Performance</text>
+<text font-family="Outfit,sans-serif" font-weight="800" font-size="40" fill="#fff"><tspan x="116" y="140">The</tspan><tspan x="116" y="184">Rebuild</tspan><tspan x="116" y="228">Playbook</tspan></text>
+<rect x="118" y="252" width="60" height="5" rx="2" fill="#F4611A"/>
+<text x="118" y="290" font-family="Outfit,sans-serif" font-size="14" fill="#c9d2db">12 weeks, built for your type</text>
+<rect x="70" y="24" width="252" height="300" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</g></svg>`;
+document.getElementById('book2').innerHTML=book();
+
+const params=new URLSearchParams(location.search);
+const sessionId=params.get('session_id');
+const box=document.getElementById('bbb-upsell');
+const yes=document.getElementById('bbb-yes');
+const msg=document.getElementById('bbb-message');
+const fail="Something went wrong. Reply to your Playbook email and I'll sort it.";
+let dlUrl='';
+const setLinks=()=>document.querySelectorAll('.dl').forEach(a=>{a.href=dlUrl;a.setAttribute('download','The-Rebuild-Playbook.pdf')});
+const noLink=()=>{document.getElementById('dl-main').classList.add('hide');document.getElementById('dl-missing').classList.remove('hide')};
+const done=()=>{box.innerHTML='<span class="ok">Built By Boltz added</span><h2>You\'re in, and your plan is on its way.</h2><p>Check your inbox for your intake form. Your plan will be ready within 5 working days of your form coming in.</p>'+(dlUrl?'<a class="btn" href="'+dlUrl+'" download="The-Rebuild-Playbook.pdf">Download your Playbook</a>':'')};
+if(!sessionId){noLink();box.classList.add('hide')}
+else{
+fetch('/.netlify/functions/playbook-download?session_id='+encodeURIComponent(sessionId))
+.then(r=>r.json()).then(d=>{if(d.ok&&d.url){dlUrl=d.url;setLinks();if(params.get('upsell')==='done')done()}else{noLink();box.classList.add('hide')}})
+.catch(noLink);
+if(params.get('upsell')==='done')done();
+yes&&yes.addEventListener('click',()=>{
+yes.disabled=true;yes.textContent='Adding Built By Boltz...';
+fetch('/.netlify/functions/upsell',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session_id:sessionId})})
+.then(r=>r.json()).then(d=>{if(d.ok)return done();if(d.fallback){location.href=d.fallback;return}
+msg.textContent=d.error||fail;yes.disabled=false;yes.textContent='Yes, build my plan for $197'})
+.catch(()=>{msg.textContent=fail;yes.disabled=false;yes.textContent='Yes, build my plan for $197'})});
+}
+
+}
+</script>
+</body>
+</html>

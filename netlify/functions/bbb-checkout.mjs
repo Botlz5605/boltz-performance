@@ -19,8 +19,8 @@ export default async () => {
         metadata: { product: "built-by-boltz" },
       },
       metadata: { product: "built-by-boltz" },
-      success_url: `${site}/playbook/thanks/?upsell=done`,
-      cancel_url: `${site}/`,
+      success_url: `${site}/built-by-boltz/thanks/`,
+      cancel_url: `${site}/built-by-boltz/`,
     });
 
     return Response.redirect(session.url, 303);
