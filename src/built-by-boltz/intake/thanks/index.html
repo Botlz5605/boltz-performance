@@ -3,88 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your intake form | Built By Boltz</title>
-<meta name="description" content="Your Built By Boltz intake form.">
+<title>Form received | Built By Boltz</title>
+<meta name="description" content="Your Built By Boltz intake form is in.">
 <meta name="robots" content="noindex, nofollow">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a coach's sales page, direct and calm, not hype
-   IDEA the Playbook itself, a dark blue field manual with tabbed type sections
-   PICTURE the book cover drawn large with Challenger, Operator, Architect tabs; a 12-week grid for Built By Boltz
-   COLOUR his brand: Authority Blue #0D1B2A ground, Performance Orange #F4611A accent, light grey #e8e6e0 bands
-   TYPE Outfit 800 + Outfit 400
-   LAYOUT laptop: hero copy left, book right, bands below; phone: title, book, button, then sections */
-:root{color-scheme:light dark;--blue:#0D1B2A;--blue2:#16283b;--or:#F4611A;--or2:#d9500f;--grey:#e8e6e0;--bg:light-dark(#ffffff,#0b1622);--band:light-dark(#e8e6e0,#111f2e);--card:light-dark(#ffffff,#16283b);--ink:light-dark(#0D1B2A,#eef0f2);--mute:light-dark(#4a5866,#a9b4bf);--line:light-dark(#d4d1c9,#26394d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0 0 .4em;text-wrap:balance}
-h1{font-size:clamp(36px,5.2vw,58px)}
-h2{font-size:clamp(28px,3.6vw,40px)}
-h3{font-size:20px;letter-spacing:-.01em}
-p{margin:0 0 1em;max-width:66ch}
-.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.in{max-width:1180px;margin:0 auto}
-.dark{background:var(--blue);color:#eef0f2}
-.dark p{color:#c9d2db}
-.grey{background:var(--band)}
-nav{background:var(--blue);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(5vw,16px)}
-.mark{font-weight:800;font-size:20px;letter-spacing:-.01em}.mark b{color:var(--or)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:10px;background:var(--or);color:#fff;font:600 18px Outfit,sans-serif;text-decoration:none;border:0;cursor:pointer;text-align:center}
-.btn:hover{background:var(--or2)}.btn:focus-visible,.alt:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.btn.sm{min-height:44px;font-size:16px;padding:8px 18px}
-.alt{display:inline-block;margin-top:14px;color:inherit;font-size:16px}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.price{font-size:15px;color:#c9d2db;margin-top:12px}
-.fig{position:relative;min-height:340px}
-.fig svg{width:100%;height:100%;display:block}
-.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.dark .card{background:var(--blue2);border-color:#26394d}
-blockquote{margin:0;font-size:20px;line-height:1.4;font-weight:500}
-.type h3{color:var(--or)}
-.type dl{margin:0;display:grid;gap:8px}.type dt{font-size:14px;color:var(--mute)}.type dd{margin:0 0 6px}
-ol.ch{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 40px}
-ol.ch li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:10px}
-ol.ch span{font-weight:600;color:var(--or)}
-ul.tick{padding:0;margin:0 0 1em;list-style:none}ul.tick li{padding:6px 0 6px 30px;position:relative}
-ul.tick li::before{content:"";position:absolute;left:4px;top:14px;width:12px;height:7px;border-left:3px solid var(--or);border-bottom:3px solid var(--or);transform:rotate(-45deg)}
-ul.cross li::before{border:0;width:14px;height:3px;background:var(--mute);transform:none;top:17px}
-.buy{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
-.big{font-size:clamp(48px,7vw,72px);font-weight:800;line-height:1}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:600;font-size:18px}
-details p{margin:10px 0 0}
-footer{background:var(--blue);color:#a9b4bf;font-size:14px;padding:28px max(5vw,16px)}
-.ok{display:inline-block;background:#2a7d4f;color:#fff;border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;margin-bottom:14px}
-.offer{border:2px solid var(--or);border-radius:18px;padding:clamp(20px,4vw,40px);background:var(--card)}
-.weeks{display:grid;grid-template-columns:2.2em repeat(12,minmax(0,1fr));gap:5px;font-size:13px}
-.weeks i{display:block;aspect-ratio:1;border-radius:4px;background:#26394d}
-.weeks i.on{background:var(--or)}.weeks i.lt{background:#f7a26f}
-.weeks em{font-style:normal;color:#a9b4bf;text-align:center}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--or);color:#fff;font-weight:800;margin-bottom:12px}
-table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:15px;color:var(--mute);font-weight:600}
-@media(max-width:900px){.hero,.buy{grid-template-columns:minmax(0,1fr)}.fig{min-height:280px;max-width:460px}.cols3,.steps{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.cols2,ol.ch{grid-template-columns:minmax(0,1fr)}.weeks{gap:3px}.btn{width:100%}}
-@media(prefers-reduced-motion:reduce){.mark a{color:inherit;text-decoration:none}
-footer a{color:#c9d2db}
-.hide{display:none}
+:root{--black:#0A0A0A;--soft:#141414;--ink:#F5F5F3;--white:#FFFFFF;--orange:#C2410C;--orange2:#a3390f;--mute:rgba(245,245,243,.62);--mute2:rgba(245,245,243,.45);--line:rgba(245,245,243,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--ink);font:16px/1.6 'Outfit',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}
+.wrap{max-width:680px;margin:0 auto;padding:56px 20px 72px}
+header{text-align:center;margin-bottom:48px}
+.eyebrow{font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+h1{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;color:var(--white);font-size:clamp(34px,6vw,50px);line-height:1.1;margin-bottom:18px}
+header p{color:var(--mute);max-width:500px;margin:0 auto 10px;font-size:16px}
+header p a{color:var(--ink)}
+form{display:block}
+fieldset{border:0;margin:0 0 44px}
+legend{display:block;width:100%;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;color:var(--orange);font-size:22px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+.q{display:block;margin-bottom:26px}
+.q > .l{display:block;font-weight:600;font-size:15px;color:var(--white);margin-bottom:8px;line-height:1.45}
+.q > .h{display:block;font-size:13px;color:var(--mute2);margin:-4px 0 10px;line-height:1.5}
+.req{color:var(--white)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+input[type=text],input[type=email],input[type=number],select,textarea{width:100%;background:var(--soft);border:1px solid var(--line);border-radius:4px;color:var(--ink);font:15px 'Outfit',sans-serif;padding:12px 14px;min-height:46px;transition:border-color .2s}
+textarea{min-height:92px;resize:vertical;line-height:1.5}
+select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23F5F5F3' stroke-opacity='.6' stroke-width='1.6' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+select:invalid{color:var(--mute2)}
+option{background:var(--soft);color:var(--ink)}
+::placeholder{color:var(--mute2)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--orange)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{position:relative;display:inline-block;cursor:pointer}
+.pill input{position:absolute;opacity:0;width:1px;height:1px;left:50%;bottom:0}
+.pill span{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:10px 18px;font-size:14px;color:var(--mute);transition:border-color .2s,background .2s,color .2s}
+.pill:hover span{border-color:rgba(194,65,12,.55);color:var(--ink)}
+.pill input:checked + span{border-color:var(--orange);background:rgba(194,65,12,.16);color:var(--white)}
+.pill input:focus-visible + span{outline:2px solid var(--orange);outline-offset:2px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.submit{display:block;width:100%;background:var(--orange);color:var(--white);border:0;border-radius:4px;padding:19px 24px;font:700 15px 'Outfit',sans-serif;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:background .2s,transform .15s}
+.submit:hover{background:var(--orange2);transform:translateY(-1px)}
+.submit:focus-visible{outline:2px solid var(--white);outline-offset:3px}
+.after{text-align:center;font-size:13px;color:var(--mute2);margin-top:16px}
+.after a{color:var(--mute)}
+footer{text-align:center;font-size:13px;color:var(--mute2);padding:28px 20px;border-top:1px solid rgba(245,245,243,.08)}
+footer a{color:var(--mute);text-decoration:none}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:0}.wrap{padding-top:40px}}
+
+.done{text-align:center;padding-top:40px}
+.done p{color:var(--mute);max-width:500px;margin:0 auto 14px}
+.tick{width:64px;height:64px;border-radius:50%;border:2px solid var(--orange);display:grid;place-items:center;margin:0 auto 26px}
+.steps{list-style:none;max-width:500px;margin:34px auto 0;text-align:left;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line);color:var(--mute)}
+.steps b{font-family:'Anton',sans-serif;font-weight:400;color:var(--orange);font-size:22px;line-height:1.2}
+.steps strong{display:block;color:var(--white);font-weight:600}
 </style>
 </head>
 <body>
-<nav><div class="mark"><a href="/">Boltz <b>Performance</b></a></div></nav>
-<main><section class="band dark"><div class="in" style="max-width:820px">
-<span class="ok">Form received</span>
-<h1>Thanks, I've got everything I need</h1>
-<p style="font-size:19px">I'll start on your plan now. It will be ready within 5 working days, and I'll send it with a short video that walks you through it.</p>
-<p class="price">If you think of something you forgot, reply to your Built By Boltz email and tell me.</p>
-</div></section></main>
-<footer><div class="in">Boltz Performance · <a href="/">coachboltz.com</a> · <a href="https://instagram.com/iamcoachboltz" target="_blank" rel="noopener">Instagram @iamcoachboltz</a> · <a href="/privacy/">Privacy</a></div></footer>
+<div class="wrap done">
+<div class="tick"><svg width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true"><path d="M2 11.5l8 8L26 2.5" stroke="#C2410C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="eyebrow">Built By Boltz</div>
+<h1>Form Received</h1>
+<p>Thanks for taking the time. I'll read every answer before I start on your plan.</p>
+<ol class="steps">
+<li><b>01</b><div><strong>I build your plan</strong>Your training and food plan, built around your Neurobuild type and your week.</div></li>
+<li><b>02</b><div><strong>Your plan lands in your inbox</strong>Within 5 working days, with a short video that walks you through it.</div></li>
+<li><b>03</b><div><strong>You start week one</strong>If anything changes before then, reply to my welcome email and tell me.</div></li>
+</ol>
+</div>
+<footer>Boltz Performance &middot; <a href="/">coachboltz.com</a> &middot; <a href="https://instagram.com/iamcoachboltz" target="_blank" rel="noopener">@iamcoachboltz</a> &middot; <a href="/privacy/">Privacy</a></footer>
 </body>
 </html>
