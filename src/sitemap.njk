@@ -13,6 +13,11 @@ eleventyExcludeFromCollections: true
     <lastmod>{{ collections.posts[0].date | date("yyyy-LL-dd") }}</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://coachboltz.com/privacy/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.2</priority>
+  </url>
 {%- for post in collections.posts %}
   <url>
     <loc>https://coachboltz.com{{ post.url }}</loc>
