@@ -41,6 +41,8 @@ export async function stripe(method, path, params, { idempotencyKey } = {}) {
   const headers = {
     Authorization: `Bearer ${env("STRIPE_SECRET_KEY")}`,
     "Content-Type": "application/x-www-form-urlencoded",
+    // Pin the API version so an older account default can't change how requests are read.
+    "Stripe-Version": "2024-06-20",
   };
   if (idempotencyKey) headers["Idempotency-Key"] = idempotencyKey;
 
@@ -124,7 +126,11 @@ export async function addBuyerToKit({ email, firstName, tagId, sequenceId }) {
 export function safeReason(err) {
   if (err?.message?.startsWith("Missing environment variable")) return err.message;
   const e = err?.stripe || {};
-  if (e.type || e.code) return [e.type, e.code, e.param].filter(Boolean).join(" / ");
+  if (e.type || e.code) {
+    // Stripe's message never holds a full key; mask anything key-shaped anyway.
+    const msg = (e.message || "").replace(/\b(sk|rk|pk|whsec)_[A-Za-z0-9_]+/g, "[key]").slice(0, 200);
+    return [e.type, e.code, e.param, msg].filter(Boolean).join(" / ");
+  }
   return err?.name || "unknown";
 }
 
