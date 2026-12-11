@@ -144,10 +144,10 @@ let dlUrl='';
 const setLinks=()=>document.querySelectorAll('.dl').forEach(a=>{a.href=dlUrl;a.setAttribute('download','The-Rebuild-Playbook.pdf')});
 const noLink=()=>{document.getElementById('dl-main').classList.add('hide');document.getElementById('dl-intro').classList.add('hide');document.getElementById('dl-missing').classList.remove('hide')};
 const done=()=>{box.innerHTML='<span class="ok">Built By Boltz added</span><h2>You\'re in, and your plan is on its way.</h2><p>Check your inbox for your intake form. Your plan will be ready within 5 working days of your form coming in.</p>'+(dlUrl?'<a class="btn" href="'+dlUrl+'" download="The-Rebuild-Playbook.pdf">Download your Playbook</a>':'')};
-if(!sessionId){noLink();box.classList.add('hide')}
+if(!sessionId){noLink();box.closest('section').classList.add('hide')}
 else{
 fetch('/.netlify/functions/playbook-download?session_id='+encodeURIComponent(sessionId))
-.then(r=>r.json()).then(d=>{if(d.ok&&d.url){dlUrl=d.url;setLinks();if(params.get('upsell')==='done')done()}else{noLink();box.classList.add('hide')}})
+.then(r=>r.json()).then(d=>{if(d.ok&&d.url){dlUrl=d.url;setLinks();if(params.get('upsell')==='done')done()}else{noLink();box.closest('section').classList.add('hide')}})
 .catch(noLink);
 if(params.get('upsell')==='done')done();
 yes&&yes.addEventListener('click',()=>{
