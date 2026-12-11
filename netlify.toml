@@ -36,3 +36,8 @@
   for = "/playbook/files-73ffa8b14ebb/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/built-by-boltz/intake/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
