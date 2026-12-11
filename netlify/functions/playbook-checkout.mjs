@@ -4,7 +4,7 @@
 // The checkout saves the buyer's card for one later charge, so the thank-you page
 // can add Built By Boltz in one click. The consent line under the Pay button tells them so.
 
-import { stripe, config } from "../lib/stripe-kit.mjs";
+import { stripe, config, safeReason } from "../lib/stripe-kit.mjs";
 
 export default async () => {
   try {
@@ -31,7 +31,7 @@ export default async () => {
     return Response.redirect(session.url, 303);
   } catch (err) {
     console.error("playbook-checkout failed:", err.message);
-    return new Response("Checkout is not available right now. Please try again in a minute.", {
+    return new Response(`Checkout is not available right now. Please try again in a minute. (${safeReason(err)})`, {
       status: 500,
     });
   }

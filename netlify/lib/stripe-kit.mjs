@@ -5,7 +5,7 @@
 import crypto from "node:crypto";
 
 const env = (name) => {
-  const value = process.env[name];
+  const value = (process.env[name] || "").trim();
   if (!value) throw new Error(`Missing environment variable ${name}`);
   return value;
 };
@@ -117,6 +117,15 @@ export async function addBuyerToKit({ email, firstName, tagId, sequenceId }) {
   await kit("/subscribers", { email_address: email, first_name: firstName || undefined });
   if (tagId) await kit(`/tags/${tagId}/subscribers`, { email_address: email });
   if (sequenceId) await kit(`/sequences/${sequenceId}/subscribers`, { email_address: email });
+}
+
+// A short reason that is safe to show on the page: never a key, only which
+// setting is missing or which kind of error Stripe gave.
+export function safeReason(err) {
+  if (err?.message?.startsWith("Missing environment variable")) return err.message;
+  const e = err?.stripe || {};
+  if (e.type || e.code) return [e.type, e.code, e.param].filter(Boolean).join(" / ");
+  return err?.name || "unknown";
 }
 
 export const json = (status, data) =>
