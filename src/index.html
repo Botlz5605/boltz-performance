@@ -1067,7 +1067,7 @@ src="https://www.facebook.com/tr?id=2447146992781204&ev=PageView&noscript=1"
   <div class="container mid-cta-inner">
     <h2 class="mid-cta-headline display">Stop Reading. Start The Assessment.</h2>
     <p class="mid-cta-sub">30 minutes, one-on-one with Coach Boltz. No pressure, no sales script — just a plan.</p>
-    <a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="btn-primary btn-dark">Book Your Strategy Call</a>
+    <a href="https://calendly.com/coach-ihp/1-1consult" class="btn-primary btn-dark" onclick="return openBookingFlow(event)">Book Your Strategy Call</a>
   </div>
 </section>
 
@@ -1199,8 +1199,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
   window.addEventListener('message', function(e) {
     if (e.data && e.data.event === 'calendly.event_scheduled') {
+      // Meta Pixel: a strategy call was booked in the Calendly popup.
+      if (window.fbq) fbq('track', 'Schedule', { content_name: 'Strategy Call' });
       if (window.tf) {
-        window.tf.createPopup('jRwRfkqV', { size: 100 }).open();
+        window.tf.createPopup('jRwRfkqV', {
+          size: 100,
+          // Meta Pixel: the coaching application was submitted.
+          onSubmit: function() {
+            if (window.fbq) fbq('track', 'SubmitApplication', { content_name: '1:1 Coaching Application' });
+          }
+        }).open();
       }
     }
   });
