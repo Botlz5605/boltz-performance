@@ -126,11 +126,7 @@ export async function addBuyerToKit({ email, firstName, tagId, sequenceId }) {
 export function safeReason(err) {
   if (err?.message?.startsWith("Missing environment variable")) return err.message;
   const e = err?.stripe || {};
-  if (e.type || e.code) {
-    // Stripe's message never holds a full key; mask anything key-shaped anyway.
-    const msg = (e.message || "").replace(/\b(sk|rk|pk|whsec)_[A-Za-z0-9_]+/g, "[key]").slice(0, 200);
-    return [e.type, e.code, e.param, msg].filter(Boolean).join(" / ");
-  }
+  if (e.type || e.code) return [e.type, e.code].filter(Boolean).join(" / ");
   return err?.name || "unknown";
 }
 
