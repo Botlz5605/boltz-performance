@@ -9,71 +9,78 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a coach's sales page, direct and calm, not hype
-   IDEA the Playbook itself, a dark blue field manual with tabbed type sections
-   PICTURE the book cover drawn large with Challenger, Operator, Architect tabs; a 12-week grid for Built By Boltz
-   COLOUR his brand: Authority Blue #0D1B2A ground, Performance Orange #F4611A accent, light grey #e8e6e0 bands
-   TYPE Outfit 800 + Outfit 400
-   LAYOUT laptop: hero copy left, book right, bands below; phone: title, book, button, then sections */
-:root{color-scheme:light dark;--blue:#0D1B2A;--blue2:#16283b;--or:#F4611A;--or2:#d9500f;--grey:#e8e6e0;--bg:light-dark(#ffffff,#0b1622);--band:light-dark(#e8e6e0,#111f2e);--card:light-dark(#ffffff,#16283b);--ink:light-dark(#0D1B2A,#eef0f2);--mute:light-dark(#4a5866,#a9b4bf);--line:light-dark(#d4d1c9,#26394d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Forge look, matched to the intake form: black ground, burnt orange accent, Anton headings, Outfit body */
+:root{color-scheme:dark;--black:#0A0A0A;--soft:#141414;--band:#111111;--white:#FFFFFF;--ink:#F5F5F3;--or:#C2410C;--or2:#E0733F;--orh:#a3390f;--card:#141414;--mute:rgba(245,245,243,.62);--mute2:rgba(245,245,243,.45);--line:rgba(245,245,243,.14)}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0 0 .4em;text-wrap:balance}
-h1{font-size:clamp(36px,5.2vw,58px)}
-h2{font-size:clamp(28px,3.6vw,40px)}
-h3{font-size:20px;letter-spacing:-.01em}
-p{margin:0 0 1em;max-width:66ch}
-.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+body{background:var(--black);color:var(--ink);font:17px/1.6 'Outfit',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.1;color:var(--white);margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,64px)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+h3{font-weight:700;font-size:20px;line-height:1.25;color:var(--white);margin:0 0 .4em}
+p{margin:0 0 1em;max-width:66ch;color:var(--mute)}
+strong{color:var(--white)}
+a{color:var(--ink)}
+.band{padding-block:clamp(44px,6vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);border-top:1px solid rgba(245,245,243,.08)}
 .in{max-width:1180px;margin:0 auto}
-.dark{background:var(--blue);color:#eef0f2}
-.dark p{color:#c9d2db}
+.dark{background:var(--black)}
+.dark p{color:var(--mute)}
 .grey{background:var(--band)}
-nav{background:var(--blue);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(5vw,16px)}
-.mark{font-weight:800;font-size:20px;letter-spacing:-.01em}.mark b{color:var(--or)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:10px;background:var(--or);color:#fff;font:600 18px Outfit,sans-serif;text-decoration:none;border:0;cursor:pointer;text-align:center}
-.btn:hover{background:var(--or2)}.btn:focus-visible,.alt:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.btn.sm{min-height:44px;font-size:16px;padding:8px 18px}
-.alt{display:inline-block;margin-top:14px;color:inherit;font-size:16px}
+nav{background:var(--black);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px max(5vw,16px);border-bottom:1px solid var(--line)}
+.mark{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.03em;font-size:22px;color:var(--white)}.mark b{color:var(--or);font-weight:400}
+.mark a{color:inherit;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:16px 28px;border-radius:4px;background:var(--or);color:var(--white);font:700 15px 'Outfit',sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;text-align:center;transition:background .2s,transform .15s}
+.btn:hover{background:var(--orh);transform:translateY(-1px)}
+.btn:disabled{opacity:.7;cursor:default;transform:none}
+.btn:focus-visible,.alt:focus-visible{outline:2px solid var(--white);outline-offset:3px}
+.btn.sm{min-height:44px;font-size:13px;padding:10px 18px}
+.alt{display:inline-block;margin-top:16px;color:var(--mute);font-size:15px}
+.alt:hover{color:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.price{font-size:15px;color:#c9d2db;margin-top:12px}
+.hero > div > p:first-of-type{color:var(--ink)}
+.price{font-size:15px;color:var(--mute2);margin-top:14px}
+.price a{color:var(--ink)}
 .fig{position:relative;min-height:340px}
 .fig svg{width:100%;height:100%;display:block}
-.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.dark .card{background:var(--blue2);border-color:#26394d}
-blockquote{margin:0;font-size:20px;line-height:1.4;font-weight:500}
-.type h3{color:var(--or)}
-.type dl{margin:0;display:grid;gap:8px}.type dt{font-size:14px;color:var(--mute)}.type dd{margin:0 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:24px}
+.dark .card{background:var(--soft)}
+blockquote{margin:0;font-size:19px;line-height:1.45;font-weight:500;color:var(--white);border-left:3px solid var(--or);padding-left:16px}
+.type h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;font-size:24px;color:var(--or);padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.type dl{margin:0;display:grid;gap:6px}.type dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute2)}.type dd{margin:0 0 10px;color:var(--ink)}
 ol.ch{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 40px}
-ol.ch li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:10px}
-ol.ch span{font-weight:600;color:var(--or)}
-ul.tick{padding:0;margin:0 0 1em;list-style:none}ul.tick li{padding:6px 0 6px 30px;position:relative}
-ul.tick li::before{content:"";position:absolute;left:4px;top:14px;width:12px;height:7px;border-left:3px solid var(--or);border-bottom:3px solid var(--or);transform:rotate(-45deg)}
-ul.cross li::before{border:0;width:14px;height:3px;background:var(--mute);transform:none;top:17px}
+ol.ch li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px}
+ol.ch li > span{font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--or);padding-top:3px}
+ol.ch strong{color:var(--white)}
+ul.tick{padding:0;margin:0 0 1em;list-style:none}ul.tick li{padding:7px 0 7px 30px;position:relative;color:var(--ink)}
+ul.tick li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:3px solid var(--or);border-bottom:3px solid var(--or);transform:rotate(-45deg)}
+ul.cross li{color:var(--mute)}
+ul.cross li::before{border:0;width:14px;height:3px;background:var(--mute2);transform:none;top:18px}
 .buy{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
-.big{font-size:clamp(48px,7vw,72px);font-weight:800;line-height:1}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:600;font-size:18px}
+.buy .card{border-color:var(--or)}
+.buy .card .btn{width:100%}
+.big{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(56px,8vw,84px);line-height:1;color:var(--white)}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;color:var(--white)}
+summary::marker{color:var(--or)}
 details p{margin:10px 0 0}
-footer{background:var(--blue);color:#a9b4bf;font-size:14px;padding:28px max(5vw,16px)}
-.ok{display:inline-block;background:#2a7d4f;color:#fff;border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;margin-bottom:14px}
-.offer{border:2px solid var(--or);border-radius:18px;padding:clamp(20px,4vw,40px);background:var(--card)}
-.weeks{display:grid;grid-template-columns:2.2em repeat(12,minmax(0,1fr));gap:5px;font-size:13px}
-.weeks i{display:block;aspect-ratio:1;border-radius:4px;background:#26394d}
-.weeks i.on{background:var(--or)}.weeks i.lt{background:#f7a26f}
-.weeks em{font-style:normal;color:#a9b4bf;text-align:center}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--or);color:#fff;font-weight:800;margin-bottom:12px}
-table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:15px;color:var(--mute);font-weight:600}
+footer{background:var(--black);color:var(--mute2);font-size:13px;padding:28px max(5vw,16px);border-top:1px solid rgba(245,245,243,.08);text-align:center}
+footer a{color:var(--mute);text-decoration:none}
+footer a:hover{color:var(--ink)}
+.ok{display:inline-block;border:1px solid var(--or);background:rgba(194,65,12,.16);color:var(--white);border-radius:4px;padding:6px 14px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+.offer{border:1px solid var(--or);border-radius:4px;padding:clamp(22px,4vw,44px);background:var(--soft)}
+.weeks{display:grid;grid-template-columns:2.4em repeat(12,minmax(0,1fr));gap:5px;font-size:12px}
+.weeks i{display:block;aspect-ratio:1;border-radius:3px;background:#262626}
+.weeks i.on{background:var(--or)}.weeks i.lt{background:var(--or2);opacity:.55}
+.weeks em{font-style:normal;color:var(--mute2);text-align:center}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:4px;background:var(--or);color:var(--white);font-family:'Anton',sans-serif;font-size:20px;margin-bottom:14px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);font-weight:700}
 @media(max-width:900px){.hero,.buy{grid-template-columns:minmax(0,1fr)}.fig{min-height:280px;max-width:460px}.cols3,.steps{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.cols2,ol.ch{grid-template-columns:minmax(0,1fr)}.weeks{gap:3px}.btn{width:100%}}
-.mark a{color:inherit;text-decoration:none}
-footer a{color:#c9d2db}
+@media(max-width:640px){.cols2,ol.ch{grid-template-columns:minmax(0,1fr)}.weeks{gap:3px}.btn{width:100%}.btn.sm{width:auto}}
 .hide{display:none}
 </style>
 </head>
@@ -148,20 +155,20 @@ footer a{color:#c9d2db}
 {
 const chapters=[["Find your type","Take the quiz and learn how your type trains, eats and recovers"],["Set your numbers","Your calories and protein, split into training and rest days"],["Train for your type","A 12-week, three-day template for each type"],["Eat without a scale","Hand portions for when you can't weigh food"],["Eating out and weekends","Ten rules and a plan for Friday to Sunday"],["Travel","Sessions for any hotel room and how to eat on the road"],["The Off-Plan Plan","Plan for the big event, then review it without guilt"],["The 72-Hour Restart","Three simple days to get back on track"],["Weekly self check-in","Five questions every Sunday that keep you honest"],["What happens next","How to keep going, on your own or with me"]];
 const ol=document.getElementById('chapters');
-ol.innerHTML=chapters.map((c,i)=>'<li><span>Chapter '+(i+1)+'</span><div><strong>'+c[0]+'</strong><br><span style="color:var(--mute);font-weight:400">'+c[1]+'</span></div></li>').join('');
+ol.innerHTML=chapters.map((c,i)=>'<li><span>Chapter '+(i+1)+'</span><div><strong>'+c[0]+'</strong><br><span style="color:var(--mute);font-weight:400;font-size:15px;letter-spacing:0;text-transform:none">'+c[1]+'</span></div></li>').join('');
 
 const book=()=>`<svg viewBox="0 0 440 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The Rebuild Playbook cover with tabs for Challenger, Operator and Architect">
 <ellipse cx="215" cy="334" rx="170" ry="14" fill="#000" opacity=".35"/>
 <g transform="rotate(-4 220 180)">
 <rect x="86" y="34" width="250" height="296" rx="6" fill="#e8e6e0"/>
 <rect x="80" y="30" width="250" height="296" rx="6" fill="#f4f2ec"/>
-${[["Challenger",70],["Operator",130],["Architect",190]].map(([t,y],i)=>`<g><rect x="318" y="${y}" width="74" height="46" rx="6" fill="${['#F4611A','#f7a26f','#c9d2db'][i]}"/><text x="358" y="${y+28}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="600" font-size="12" fill="#0D1B2A">${t}</text></g>`).join('')}
-<rect x="70" y="24" width="252" height="300" rx="6" fill="#16283b"/>
-<rect x="70" y="24" width="24" height="300" rx="6" fill="#F4611A"/>
-<rect x="94" y="24" width="4" height="300" fill="#0D1B2A" opacity=".5"/>
-<text x="118" y="78" font-family="Outfit,sans-serif" font-weight="500" font-size="14" fill="#F4611A">Boltz Performance</text>
-<text font-family="Outfit,sans-serif" font-weight="800" font-size="40" fill="#fff"><tspan x="116" y="140">The</tspan><tspan x="116" y="184">Rebuild</tspan><tspan x="116" y="228">Playbook</tspan></text>
-<rect x="118" y="252" width="60" height="5" rx="2" fill="#F4611A"/>
+${[["Challenger",70],["Operator",130],["Architect",190]].map(([t,y],i)=>`<g><rect x="318" y="${y}" width="74" height="46" rx="6" fill="${['#C2410C','#E0733F','#c9d2db'][i]}"/><text x="358" y="${y+28}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="600" font-size="12" fill="#0A0A0A">${t}</text></g>`).join('')}
+<rect x="70" y="24" width="252" height="300" rx="6" fill="#141414"/>
+<rect x="70" y="24" width="24" height="300" rx="6" fill="#C2410C"/>
+<rect x="94" y="24" width="4" height="300" fill="#0A0A0A" opacity=".5"/>
+<text x="118" y="78" font-family="Outfit,sans-serif" font-weight="500" font-size="14" fill="#C2410C">Boltz Performance</text>
+<text font-family="Anton,sans-serif" font-weight="400" font-size="46" fill="#fff"><tspan x="116" y="142">THE</tspan><tspan x="116" y="190">REBUILD</tspan><tspan x="116" y="238">PLAYBOOK</tspan></text>
+<rect x="118" y="252" width="60" height="5" rx="2" fill="#C2410C"/>
 <text x="118" y="290" font-family="Outfit,sans-serif" font-size="14" fill="#c9d2db">12 weeks, built for your type</text>
 <rect x="70" y="24" width="252" height="300" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
 </g></svg>`;
