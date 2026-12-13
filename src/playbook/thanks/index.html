@@ -81,6 +81,9 @@ footer a:hover{color:var(--ink)}
 table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);font-weight:700}
 @media(max-width:900px){.hero,.buy{grid-template-columns:minmax(0,1fr)}.fig{min-height:280px;max-width:460px}.cols3,.steps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.cols2,ol.ch{grid-template-columns:minmax(0,1fr)}.weeks{gap:3px}.btn{width:100%}.btn.sm{width:auto}}
+.fig.cover{min-height:0;display:flex;justify-content:center}
+.fig.cover img{display:block;width:100%;max-width:420px;height:auto;border-radius:4px;box-shadow:0 30px 70px rgba(0,0,0,.65),0 0 0 1px rgba(245,245,243,.08);transform:rotate(-2deg)}
+@media(max-width:900px){.fig.cover img{max-width:340px}}
 .hide{display:none}
 </style>
 </head>
@@ -112,28 +115,12 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:14px 10p
 <a class="btn dl" href="#" id="dl-main">Download the Playbook</a>
 <p class="hide" id="dl-missing">Your download link is in the email I just sent you. If you can't find it, reply to that email and I'll send it again.</p>
 <p class="price">First step: take the free Neurobuild quiz and find your type. <a href="https://neurobuildquiz.com/" target="_blank" rel="noopener" style="color:#fff">Take the quiz</a></p></div>
-<div class="fig" id="book2"></div>
+<div class="fig cover" id="book2"><img src="/playbook/playbook-cover.jpg" alt="The Rebuild Playbook cover, with Coach Boltz in the gym" width="900" height="1273"></div>
 </div></section>
 </main>
 <footer><div class="in">Boltz Performance · <a href="/">coachboltz.com</a> · <a href="https://instagram.com/iamcoachboltz" target="_blank" rel="noopener">Instagram @iamcoachboltz</a> · <a href="/privacy/">Privacy</a></div></footer>
 <script>
 {
-const book=()=>`<svg viewBox="0 0 440 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The Rebuild Playbook cover with tabs for Challenger, Operator and Architect">
-<ellipse cx="215" cy="334" rx="170" ry="14" fill="#000" opacity=".35"/>
-<g transform="rotate(-4 220 180)">
-<rect x="86" y="34" width="250" height="296" rx="6" fill="#e8e6e0"/>
-<rect x="80" y="30" width="250" height="296" rx="6" fill="#f4f2ec"/>
-${[["Challenger",70],["Operator",130],["Architect",190]].map(([t,y],i)=>`<g><rect x="318" y="${y}" width="74" height="46" rx="6" fill="${['#C2410C','#E0733F','#c9d2db'][i]}"/><text x="358" y="${y+28}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="600" font-size="12" fill="#0A0A0A">${t}</text></g>`).join('')}
-<rect x="70" y="24" width="252" height="300" rx="6" fill="#141414"/>
-<rect x="70" y="24" width="24" height="300" rx="6" fill="#C2410C"/>
-<rect x="94" y="24" width="4" height="300" fill="#0A0A0A" opacity=".5"/>
-<text x="118" y="78" font-family="Outfit,sans-serif" font-weight="500" font-size="14" fill="#C2410C">Boltz Performance</text>
-<text font-family="Anton,sans-serif" font-weight="400" font-size="46" fill="#fff"><tspan x="116" y="142">THE</tspan><tspan x="116" y="190">REBUILD</tspan><tspan x="116" y="238">PLAYBOOK</tspan></text>
-<rect x="118" y="252" width="60" height="5" rx="2" fill="#C2410C"/>
-<text x="118" y="290" font-family="Outfit,sans-serif" font-size="14" fill="#c9d2db">12 weeks, built for your type</text>
-<rect x="70" y="24" width="252" height="300" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
-</g></svg>`;
-document.getElementById('book2').innerHTML=book();
 
 const params=new URLSearchParams(location.search);
 const sessionId=params.get('session_id');
