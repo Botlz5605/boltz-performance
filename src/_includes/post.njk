@@ -25,6 +25,10 @@ section: blog
   .post-body th, .post-body td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(245,245,243,0.12);}
   .post-body th{color:var(--white-pure);font-weight:700;background:var(--card-bg);}
   .post-body td{color:var(--text-muted-dark);}
+  .post-author{max-width:700px;margin:0 auto 40px;padding:24px 26px;border:1px solid var(--card-border);background:var(--card-bg);border-radius:10px;font-size:15.5px;line-height:1.65;color:var(--text-muted-dark);}
+  .post-author strong{color:var(--white-pure);}
+  .post-author a{color:var(--orange-text);font-weight:600;}
+  @media (max-width:760px){ .post-author{margin:0 24px 40px;} }
   .post-cta{max-width:700px;margin:0 auto;padding:0 24px 100px;text-align:center;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;}
 
   /* Large screens: wider article, bigger type (kept to a comfortable reading width) */
@@ -50,13 +54,16 @@ section: blog
 <div class="post-hero">
   <span class="post-eyebrow">Boltz Performance Blog</span>
   <h1 class="post-title display">{{ title }}</h1>
-  <div class="post-date">By <a href="/#about">Coach Boltz</a>, ISSA Elite Trainer &middot; <time datetime="{{ date | date('yyyy-LL-dd') }}">{{ date | date("MMMM D, YYYY") }}</time>{% if updated %} &middot; Updated <time datetime="{{ updated | date('yyyy-LL-dd') }}">{{ updated | date("MMMM D, YYYY") }}</time>{% endif %}</div>
+  <div class="post-date">By <a href="/about/">Coach Boltz</a>, ISSA Elite Trainer &middot; <time datetime="{{ date | date('yyyy-LL-dd') }}">{{ date | date("MMMM D, YYYY") }}</time>{% if updated %} &middot; Updated <time datetime="{{ updated | date('yyyy-LL-dd') }}">{{ updated | date("MMMM D, YYYY") }}</time>{% endif %}</div>
 </div>
 {% if image %}<img class="post-hero-img" src="{{ image }}" alt="{{ imageAlt or '' }}" fetchpriority="high">{% endif %}
 <div class="post-body">
   {{ content | safe }}
 </div>
+<div class="post-author">
+  <p><strong>About the author:</strong> Matt "Boltz" Bolton is an Army veteran and ISSA Elite Trainer who coaches clients worldwide from Bali. He builds each client's training and nutrition around their bloodwork and their Neurobuild type. <a href="/about/">Read his story.</a></p>
+</div>
 <div class="post-cta">
-  <a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-outline">Take The Free Assessment</a>
-  <a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="btn-primary">Book Your Strategy Call</a>
+  <a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-outline">Find My Neurobuild Type</a>
+  <a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="btn-primary">Book Your Free Strategy Call</a>
 </div>

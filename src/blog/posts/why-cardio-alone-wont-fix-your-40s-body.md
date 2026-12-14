@@ -1,5 +1,5 @@
 ---
-title: "Why Cardio Alone Won't Fix Your 40s Body"
+title: "Why Cardio Alone Won't Fix Your Body in Your 40s, and What Will"
 seoTitle: "Why Cardio Alone Won't Fix Your 40s Body"
 date: 2026-08-10
 image: "/images/gallery-pullup.webp"

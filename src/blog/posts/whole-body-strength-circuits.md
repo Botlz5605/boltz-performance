@@ -1,5 +1,5 @@
 ---
-title: "Whole Body Strength Circuits: 2–3 Rep Workouts For Men Over 40"
+title: "Whole Body Strength Circuits: Low-Rep Strength Training for Adults Over 40"
 seoTitle: "Whole Body Strength Circuits Over 40"
 date: 2026-08-12
 image: "/images/gallery-whiteboard.webp"
