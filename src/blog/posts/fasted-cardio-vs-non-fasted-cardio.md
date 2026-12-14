@@ -1,5 +1,5 @@
 ---
-title: "Fasted Cardio vs Non-Fasted Cardio: Which Is Better for Men Over 40?"
+title: "Fasted vs Fed Cardio: Which Is Better for Fat Loss Over 40?"
 seoTitle: "Fasted vs Non-Fasted Cardio After 40"
 date: 2026-08-11
 image: "/images/gallery-cablepress.webp"

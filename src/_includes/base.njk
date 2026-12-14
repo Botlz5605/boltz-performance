@@ -24,9 +24,9 @@
       "name": "Boltz Performance Coaching",
       "url": "https://coachboltz.com/",
       "image": "https://coachboltz.com/images/coach-intro.webp",
-      "description": "Online 1:1 strength and nutrition coaching for adults 40+, built around a neurotype assessment and bloodwork review.",
+      "description": "1-on-1 online fitness and nutrition coaching built around bloodwork and neurotype.",
       "areaServed": "Worldwide",
-      "priceRange": "$300-$400 per month",
+      "priceRange": "$300-$400 every 4 weeks",
       "founder": { "@id": "https://coachboltz.com/#coach" },
       "sameAs": ["https://instagram.com/iamcoachboltz"]
     },
@@ -36,13 +36,13 @@
       "name": "Matt Bolton",
       "alternateName": "Coach Boltz",
       "jobTitle": "Online Strength and Nutrition Coach",
-      "url": "https://coachboltz.com/#about",
+      "url": "https://coachboltz.com/about/",
       "image": "https://coachboltz.com/images/coach-intro.webp",
       "worksFor": { "@id": "https://coachboltz.com/#business" },
       "hasCredential": [
         { "@type": "EducationalOccupationalCredential", "name": "ISSA Elite Trainer", "recognizedBy": { "@type": "Organization", "name": "International Sports Sciences Association" } }
       ],
-      "knowsAbout": ["Strength training over 40", "Body recomposition", "Nutrition coaching", "Carb cycling", "Neurotype training", "Isometric and eccentric training"],
+      "knowsAbout": ["Strength training", "Body recomposition", "Nutrition coaching", "Carb cycling", "Neurotype training", "Isometric and eccentric training"],
       "sameAs": ["https://instagram.com/iamcoachboltz"]
     },
     {
@@ -191,21 +191,23 @@ src="https://www.facebook.com/tr?id=2447146992781204&ev=PageView&noscript=1"
 
 <nav class="nav" id="nav">
 <a href="/" class="nav-logo">BOLTZ<span> PERFORMANCE</span></a>
-<div class="nav-links"><a href="/blog/" class="{% if section == 'blog' %}active{% endif %}">Blog</a></div>
+<div class="nav-links"><a href="/blog/" class="{% if section == 'blog' %}active{% endif %}">Blog</a><a href="/about/" class="{% if section == 'about' %}active{% endif %}">About</a></div>
 <div class="nav-right">
-<a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="nav-quiz">Free Neurobuild Assessment</a>
-<a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="nav-cta">Book Your Strategy Call</a>
+<a href="https://neurotypeassessment.netlify.app/" target="_blank" rel="noopener noreferrer" class="nav-quiz">Find Your Type (Free)</a>
+<a href="https://calendly.com/coach-ihp/1-1consult" target="_blank" rel="noopener noreferrer" class="nav-cta">Book A Free Call</a>
 </div>
 </nav>
 
 {{ content | safe }}
 
 <footer>
-<p class="footer-credentials"><strong>Coach Boltz</strong> — ISSA Elite Trainer &middot; Army Veteran &middot; Neurotype Certified &middot; Hormone Specialist</p>
+<p class="footer-credentials"><strong>Coach Boltz</strong> &middot; ISSA Elite Trainer &middot; Army Veteran &middot; Neurotype Certified &middot; Hormone Specialist</p>
 <div class="footer-links">
-<a href="https://instagram.com/iamcoachboltz" target="_blank" rel="noopener noreferrer">@iamcoachboltz</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
 <a href="/blog/">Blog</a>
-<a href="/privacy/">Privacy Policy</a>
+<a href="https://instagram.com/iamcoachboltz" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="/privacy/">Privacy</a>
 <a href="/terms/">Terms</a>
 </div>
 <p>&copy; 2026 Boltz Performance Coaching. All rights reserved.</p>
